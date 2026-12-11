@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin version="php">
+<id>zbmedia</id>
+<name>影音管家 · 防盗链播放器</name>
+<url>https://www.tingyindi.com/</url>
+<note>视频 / 音乐播放、全链路防盗链、后台媒体管理、一键生成与发布</note>
+<description>为 Z-BlogPHP 提供视频与音乐播放能力：HMAC 签名防盗链（时效 / IP / UA / Referer / 域名白名单 / 一次性令牌 / 会员等级）、HTTP Range 分段播放、远程源代理隐藏真实地址、限速与防下载、访问日志；内置媒体库与后台管理、编辑器一键插入、短代码、独立分享页，以及一键生成代码 / 生成文章并发布。</description>
+<path>main.php</path>
+<include>include.php</include>
+<level>1</level>
+<author>
+  <name>youzbl</name>
+  <email>750248848@qq.com</email>
+  <url>https://www.tingyindi.com/</url>
+</author>
+<source>
+  <name>youzbl</name>
+  <email>750248848@qq.com</email>
+  <url>https://www.tingyindi.com/</url>
+</source>
+<adapted>173555</adapted>
+<version>1.0.8</version>
+<pubdate>2026-12-01</pubdate>
+<modified>2026-12-11</modified>
+<price>0</price>
+<phpver>5.6</phpver>
+<advanced>
+  <dependency></dependency>
+  <rewritefunctions></rewritefunctions>
+  <existsfunctions></existsfunctions>
+  <conflict></conflict>
+</advanced>
+<sidebars>
+  <sidebar1></sidebar1>
+  <sidebar2></sidebar2>
+  <sidebar3></sidebar3>
+  <sidebar4></sidebar4>
+  <sidebar5></sidebar5>
+  <sidebar6></sidebar6>
+  <sidebar7></sidebar7>
+  <sidebar8></sidebar8>
+  <sidebar9></sidebar9>
+</sidebars>
+</plugin>

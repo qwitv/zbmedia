@@ -1,0 +1,21 @@
+# ZBMedia 打包排除规则（Z-BlogPHP 应用中心 zba 打包）
+# 运行时数据与用户上传内容不应进入发布包，避免覆盖站点数据
+data/config.php
+data/media.json
+data/media.lock
+data/logs/
+data/nonce/
+media/*
+publish/*
+*.log
+*.lock
+*.tok
+*.tmp
+.DS_Store
+Thumbs.db
+# 开发与版本控制文件
+.git/
+.github/
+_build/
+node_modules/
+.editorconfig
